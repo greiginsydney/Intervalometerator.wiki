@@ -101,8 +101,7 @@ I've never seen Python before in my life. I'm sure there's plenty of room for a 
 * I chose a mirror over mirrorless so the sensor can’t suffer any burn in from being exposed to the same scene for months on end.
 * Partly because I already had the DC Coupler for it and I knew that the 60D would use it.
 * On eBay not much price difference between 60D and lesser models.
-* 12MP wo
-uld give me plenty of digital zoom if the final. 18MP allows me to have digital zoom if I end up going for 4K. 
+* 12MP would give me plenty of digital zoom if the final. 18MP allows me to have digital zoom if I end up going for 4K. 
 
 A lesser model could be a better option because of size and weight.
 
