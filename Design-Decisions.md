@@ -120,6 +120,6 @@ Comparing 18MP models:
 * Canon 18-55mm f/3.5-5.6 IS is dirt cheap. Got one from eBay for next to nothing.
 * Not sure of the framing so I wanted a wide to “normal” focal length.
 * I don’t need Image Stabilisation. In fact, it must be turned off.
-* Will probably use something like f/8 so don’t need a fast lens. May even use an ND filter.
+* To avoid flicker, I will be shooting wide open, so a fast lens isn't desirable. I may even use an ND filter.
 * It’s not a fantastic lens, but should do the trick.
 * My preference would be for a 24mm pancake lens if I could be sure of the shot.
