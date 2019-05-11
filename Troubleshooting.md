@@ -4,6 +4,10 @@
 
 A browser error will show when the Pi is unable to present a web-page. 
 
+### 500 - Internal Server Error
+
+There's something wrong, most likely in intvlm8r.py. SSH or SCP to the Pi and check out the error log at /home/pi/www/gunicorn.error.
+
 ### 502 - Bad Gateway
 
 In a working (established) system, this indicates the Pi is too busy to present a web-page. You're most likely to encounter this for the first minute or two after the Pi starts, as it's copying images from the camera.
