@@ -1,0 +1,6 @@
+- [Home](https://github.com/greiginsydney/Intervalometerator/wiki)
+- Development:
+    - [Design Decisions](https://github.com/greiginsydney/Intervalometerator/wiki/Design-Decisions)
+    - [History](https://github.com/greiginsydney/Intervalometerator/wiki/History)
+- [Advanced Config](https://github.com/greiginsydney/Intervalometerator/wiki/Advanced-Config)
+- [Troubleshooting](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting)
