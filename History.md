@@ -43,4 +43,8 @@ Having reached this point, PCB art was the next step, and the first official PCB
 
 ![image](https://user-images.githubusercontent.com/11004787/56843848-ea5ad200-68e9-11e9-95e2-5f8e67256547.png)
 
-You'll notice this isn't all that dissimilar to the final product. The only additions are a resistor overlooked earlier, a few test points, plus the extra pads for all the 2.5mm PCB-mounting sockets we could find. 
+You'll notice this isn't all that dissimilar to the final prototype (below). The only additions are a resistor overlooked earlier, a few test points, plus the extra pads for all the 2.5mm PCB-mounting sockets we could find. 
+
+![image](https://user-images.githubusercontent.com/11004787/57581813-4c2d5580-7500-11e9-8d57-2947a40dfb85.png)
+
+Improvements to this version (visible as '11.10' on the component side) in the first public release of the board board are only cosmetic: some drill hole sizes enlarged and screen-print labels moved.
