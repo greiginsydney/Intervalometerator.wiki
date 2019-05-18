@@ -2,24 +2,30 @@
 
 With almost 12 months having passed from conception to the v1 public release, the hardware has evolved through a fairly standard development process. We love a "making-of", and we're pretty confident that others will appreciate seeing some of the steps that went into making the finished product.
 
+Our first record of the concept was a white-board rendering of the interaction between the components:
+
+![image](https://user-images.githubusercontent.com/11004787/57964046-9f286200-7971-11e9-80dc-8ada1862eb0f.png)
+
+This then evolved into a still very high-level hand-drawn circuit. Note the later addition of the 'running' line in blue:
+![image](https://user-images.githubusercontent.com/11004787/57581054-36666300-74f5-11e9-94cc-d382a0032cc6.png)
+
+This initial circuit had an 8V main power rail and two Vreg's, but those plans were scuppered with the unanticipated failure of what turned out to be an almost impossible to replace 8V solar charger, which was that that stage charging a pair of 18650 Li-ion batteries. With its death we ditched the idea of the camera-friendly 8V rail and migrated to a more viable 12V battery and main rail, adding a 7.5V Vreg dedicated to the camera.
+
 The first bench prototype was simply an aerial spaghetti-mess of jumper leads between the Pi and Arduino. This quickly proved itself far too fragile, so found itself cable-tied to a piece of 3mm MDF:
 
 ![image](https://user-images.githubusercontent.com/11004787/56843763-0dd14d00-68e9-11e9-9335-7f96f24e4d89.png)
 
 The shield with the optos was scavenged from another project, hence the three (disused) transistors. The white cable leaving the shield through the P-clamp is the same one returning top left, plugging into the camera's release cable. Bottom centre is the reed switch, which would later be glued inside the Pelican case. Bottom right on the MDF sheet is the RTC module, covered in a protective plastic bag.
 
-The circuit first moved from head to page in a rather conceptual arrangement. Note the later addition of the 'running' line in blue:
-![image](https://user-images.githubusercontent.com/11004787/57581054-36666300-74f5-11e9-94cc-d382a0032cc6.png)
 
-This initial circuit had an 8V main power rail and two Vreg's, but those plans were scuppered with the unanticipated failure of what turned out to be an almost impossible to replace 8V solar charger, which was that that stage charging a pair of 18650 Li-ion batteries. With its death we ditched the idea of the camera-friendly 8V rail and migrated to a more viable 12V battery and main rail, adding a 7.5V Vreg dedicated to the camera.
 
 ## I2C 
 
-This circuit and the one below fail to show all the to-ing and fro-ing regarding the voltage levels of the I2C bus. The 5V version of the Arduino Pro Mini was toyed with for a while but eventually abandoned due to its higher current consumption & the requirement for logic-level converters on the Pi's 3.3V IO lines.
+The circuits above and below fail to show all the to-ing and fro-ing regarding the voltage levels of the I2C bus. The 5V version of the Arduino Pro Mini was toyed with for a while but eventually abandoned due to its higher current consumption & the requirement for logic-level converters on the Pi's 3.3V IO lines.
 
 The downside is a slower CPU speed and a hobbled bus, with "inefficient" delays deliberately added in the Python code to reduce the demands on the poor slow Arduino.
 
-The circuit also shows external pullup resistors on the I2C bus, however it transpires these have already been implemented in hardware in EVERY version of the Pi. (Looks for the 1.8k pullups on the BCM2835 in the [published circuits] (https://www.raspberrypi.org/documentation/hardware/raspberrypi/schematics/README.md).)
+The circuit also shows external pullup resistors on the I2C bus, however it transpires these have already been implemented in hardware in EVERY version of the Pi. (Look for the 1.8k pullups on the BCM2835 in the [published circuits](https://www.raspberrypi.org/documentation/hardware/raspberrypi/schematics/README.md).)
 
 With the above resolved, we evolved into the more specific circuit, albeit still hand-drawn, complete with bad handwriting and problems remembering how to draw a TRS socket:
 
