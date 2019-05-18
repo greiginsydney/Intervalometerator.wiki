@@ -12,10 +12,13 @@ SSH or SCP to the Pi and check out the error log at /home/pi/www/gunicorn.error.
 
 ### 502 - Bad Gateway
 
-In a working (established) system, this indicates the Pi is too busy to present a web-page. You're most likely to encounter this for the first minute or two after the Pi starts, as it's copying images from the camera.
+In a working (established) system, this indicates the Pi is too busy to present a web-page. You're most likely to encounter this for the first minute or two after the Pi starts, as it's copying images from the camera. Wait a little while and refresh the page in your browser.
 
 If you're seeing this as a result of a build step, or you're working on the code, it's usually a bug. SSH or SCP to the Pi and check out the error log at /home/pi/www/gunicorn.error.
 
+### 504 - Gateway Time-out
+
+The Pi's probably still booting. Wait a little while and refresh the page in your browser.
 
 ## Application Errors 
 
