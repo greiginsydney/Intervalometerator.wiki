@@ -29,7 +29,7 @@ The circuit also shows external pullup resistors on the I2C bus, however it tran
 
 The software interaction between the two micros took some debugging, and we were lucky to have on-hand a [Salaea logic analyser](https://www.saleae.com/) which faithfully reported what was 'on the wire'. (There's some more about that on the '[Design Decisions](https://github.com/greiginsydney/Intervalometerator/wiki/Design-Decisions#i2c)' page.)
 
--- Logic analyser image goes here.
+![image](https://user-images.githubusercontent.com/44954153/58213812-dcf10600-7d36-11e9-8c44-57544953fe17.png)
 
 With the above resolved, we evolved into the more specific circuit, albeit still hand-drawn, complete with bad handwriting and problems remembering how to draw a TRS socket:
 
