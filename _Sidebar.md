@@ -4,3 +4,4 @@
     - [History](https://github.com/greiginsydney/Intervalometerator/wiki/History)
 - [Advanced Config](https://github.com/greiginsydney/Intervalometerator/wiki/Advanced-Config)
 - [Troubleshooting](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting)
+- [References](https://github.com/greiginsydney/Intervalometerator/wiki/References)
