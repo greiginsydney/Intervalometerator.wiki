@@ -58,3 +58,15 @@ You'll notice this isn't all that dissimilar to the final prototype (below). The
 ![image](https://user-images.githubusercontent.com/11004787/57581813-4c2d5580-7500-11e9-8d57-2947a40dfb85.png)
 
 Improvements to this version (visible as '11.10' on the component side) in the first public release of the board board are only cosmetic: some drill hole sizes enlarged and screen-print labels moved.
+
+## Testing
+
+Of course once it's all built, you need to test it, right?
+
+Here it is taking a shower... The round white object visible on the front is the matching white magnet for the reed switch inside. This circular magnet - normally designed to be mounted in a door - is in this test being used to 'plug' (and seal) the cable gland. The gland doubles as a handy holder for the magnet when you're shipping it.
+
+![image](https://user-images.githubusercontent.com/44954153/58220441-3dda0780-7d52-11e9-8f3c-bd76fd73ff55.png)
+
+
+
+
