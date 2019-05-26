@@ -34,7 +34,9 @@ The Pi's probably still booting. Wait a little while and refresh the page in you
 
 ## Application Errors 
 
-Application Errors are the messages that display in a red banner in the intvlm8r's web-page.
+Application Errors are usually the messages that display in a red banner in the intvlm8r's web-page.
+
+Other application errors are those values that show as "Unknown" on various pages, or if a change isn't reflected in the re-drawn page.
 
 ### Unknown Model / No or unknown camera detected
 There are many reasons why the app might report "Unknown Model", or "No or unknown camera detected".
@@ -43,9 +45,9 @@ If you receive this error after having attempted to wake the camera, the first t
 
 - #### If it's not awake
     This indicates there's an issue with the remote control interfacing.
+    - First off though, is the camera's power OK?? Make sure you can wake it by half-pressing the shutter button. If not, check the 7.5V regulator and related cabling/connectors.
     - Are the J3 and J4 jumpers set correctly, and not fallen off?
-    - The connectors at both ends of the remote control cable seated firmly?
-    - (The camera's power is OK?? Make sure you can wake it by half-pressing the shutter button. Sorry, had to ask.)
+    - Are the connectors at both ends of the remote control cable seated firmly?
 - #### If it's awake
     Something's awry with the USB.
     - The camera might be connected to the wrong USB port on a Pi Zero. (Check the component overlay in the [docs](https://github.com/greiginsydney/Intervalometerator/tree/master/docs) folder.)
@@ -56,6 +58,17 @@ If you receive this error after having attempted to wake the camera, the first t
     sudo python camera-summary.py 
     ```
      If this responds with information about your camera, there's an issue in the intvlm8r, so focus your debugging on `/home/pi/www/intvlm8r.p`. If it fails, there's a deeper underlying USB issue. See [USB errors](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#usb-errors) below.
+
+### "Unknown"
+Inside the python code, each call to a web-page starts with the variables initialised as "Unknown", and they're progressively updated with their intended value as the Pi, Arduino or camera are queried in the process of preparing the page.
+
+A value that remains "Unknown" when the page is served to the user has failed the above step. The most common instances of Unknown will be the result of a failure in the I2C communication with the Arduino, but these will usually only be a transient failure, and a refresh of the web-page will usually result in all expected values being returned.
+
+If _all_ values from the Arduino report Unknown continuously, check:
+- The aerial I2C lines between the Pi and Arduino are connected, and they're the right way around. (Refer the images on the [PCB assembly](https://github.com/greiginsydney/Intervalometerator/blob/master/docs/step4-pcb-assembly.md) page.)
+- The Arduino isn't asleep. (You might encounter this when bench testing, where you have the Pi powered using the link combo's as described in the [wiki/Advanced Config](https://github.com/greiginsydney/Intervalometerator/wiki/Advanced-Config), and the Arduino thinks the Pi is off, so it's gone to sleep too.) To check for this, link the MC pins. If the LED doesn't light, it means the Pi is asleep. Briefly short the Reed pins to wake it - but beware that it might instantly go back to sleep if you have the J2 jumpers in an off-normal state.
+- Check the config of the Pi to make sure it's not trying to talk too fast to the Arduino. Check step 100 in [step1-setup-the-Pi.md](https://github.com/greiginsydney/Intervalometerator/blob/master/docs/step1-setup-the-Pi.md#continue-with-the-piarduino-interfacing)
+- You haven't accidentally (or otherwise) used the 5V version of the Arduino Pro Mini have you?
 
 ### Could not claim the USB device
 Another thread (or user) is currently accessing the camera. This may just be a background process copying images from the camera to the Pi. This will normally be a transient error.
