@@ -47,7 +47,7 @@ If you receive this error after having attempted to wake the camera, the first t
     cd /usr/local/share/python-gphoto2/examples
     sudo python camera-summary.py 
     ```
-       If this responds with information about your camera, there's an issue in the intvlm8r, so focus your debugging on `/home/pi/www/intvlm8y.p`. If it fails, there's a deeper underlying USB issue. See "USB errors" below.
+     If this responds with information about your camera, there's an issue in the intvlm8r, so focus your debugging on `/home/pi/www/intvlm8r.p`. If it fails, there's a deeper underlying USB issue. See [USB errors](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#usb-errors) below.
 
 ### Could not claim the USB device
 Another thread (or user) is currently accessing the camera. This may just be a background process copying images from the camera to the Pi. This will normally be a transient error.
@@ -76,18 +76,71 @@ Manual intervention at this stage was required, and an in-person check of the ca
 <hr/>
 
 ## USB Errors
-If there are problems with USB communication between the Pi and the camera lots of things will stop working, but the Intervalometerator's been designed so that the camera is still able to take photos if the Pi or USB go faulty.
+If there are problems with USB communication between the Pi and the camera lots of things will stop working, but the Intervalometerator's designed so that the camera is still able to take photos if the Pi or USB go faulty.
 
 USB errors will usually manifest themselves as the total failure to communicate with the camera, beyond being able to wake it and fire scheduled photos. The browser will report "Unknown Model" and/or "No or unknown camera detected".
 
 ### Test steps
-- Before proceeding here, confirm first this isn't a different problem. See the test steps in [Unknown Model / No or unknown camera detected](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#unknown-model--no-or-unknown-camera-detected).
-- Assuming the web-site's responding we know the Pi's running, which confirms it's powered and that it's "sane" - the OS, file system and application all appear to be sufficiently intact.
-- Back so soon? Damn. Try re-seating the USB connectors at both ends. Be careful with the micro USB connector on the Pi Zero as these are relatively fragile.
-- Is the USB cable OK? Check carefully to ensure it's not been accidentally damaged by being pinched in the box's seal when it was closed?
-- Are you using the right USB port on the Pi Zero? It's labelled on the white PCB overlay, but you need to be using the USB socket closest to the HDMI socket. The other USB socket is only a power input - it's useless for communicating over.
-- Is there any sign of physical damage to the USB socket? It's not sitting at an angle: left or right, pointing up or down? It's only a surface-mounting socket, so it could have been damaged if the cable was pulled.
+Before proceeding here, confirm first this isn't a different problem. See the test steps in [Unknown Model / No or unknown camera detected](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#unknown-model--no-or-unknown-camera-detected).
+Assuming the web-site's responding we know the Pi's running, which confirms it's powered and that it's "sane" - the OS, file system and application all appear to be sufficiently intact.
+There are two paths to take now: hardware (wiring) and software. The latter is the quicker and easier to test - and less intrusive too:
+#### Software 
+
+SSH to the Pi, login and issue the command `lsusb`. All going well, something like this should be the output - with the obvious clue here being your camera is reported:
+```
+pi@intvlm8r-zero:~ $ lsusb
+Bus 001 Device 002: ID 04a9:3215 Canon, Inc.
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+```
+
+The absence of the camera can still be either hardware or software, so let's continue. Here's an example of a Pi in a faulted state:
+
+```linux
+pi@intvlm8r-zero:~ $ lsusb
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+```
+
+"dmesg" might reveal issues with USB. (`man dmesg`:"dmesg is used to examine or control the kernel ring buffer".)
+```
+pi@intvlm8r-zero:~ $ dmesg | grep usb
+[581537.438430] usb 1-1: new high-speed USB device number 104 using dwc_otg
+[581537.799353] usb 1-1: New USB device found, idVendor=04a9, idProduct=3215
+[581537.799375] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[581537.799387] usb 1-1: Product: Canon Digital Camera
+[581537.799413] usb 1-1: Manufacturer: Canon Inc.
+[585135.207038] usb 1-1: USB disconnect, device number 104
+[585137.496790] usb 1-1: new high-speed USB device number 105 using dwc_otg
+[585137.738684] usb 1-1: New USB device found, idVendor=04a9, idProduct=3215
+[585137.738721] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[585137.738731] usb 1-1: Product: Canon Digital Camera
+[585137.738738] usb 1-1: Manufacturer: Canon Inc.
+[588735.289881] usb 1-1: USB disconnect, device number 105
+[588737.469583] usb 1-1: new high-speed USB device number 106 using dwc_otg
+[588737.711450] usb 1-1: New USB device found, idVendor=04a9, idProduct=3215
+[588737.711492] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[588737.711503] usb 1-1: Product: Canon Digital Camera
+[588737.711511] usb 1-1: Manufacturer: Canon Inc.
+[592334.790059] usb usb1-port1: disabled by hub (EMI?), re-enabling...
+[592334.790093] usb 1-1: USB disconnect, device number 106
+[592335.199838] usb 1-1: new high-speed USB device number 107 using dwc_otg
+[592335.479824] usb 1-1: device descriptor read/64, error -71
+[592335.809886] usb 1-1: device descriptor read/64, error -71
+```
+The fix in this case was a reboot of the Pi, as simple as `sudo reboot now`. The faulty Pi in this real-world extract was running on the bench in "Always On" mode. It's less likely you'll encounter this problem in the field if the Pi is only running for a set period per day then shutting down.
+
+If there are no obvious errors in the dmesg output, a reboot of the Pi might be in order anyway. If camera comm's is still down after a reboot, continue to Hardware:
+
+#### Hardware
+
+Still crook?
+- Try re-seating the USB connectors at both ends. Be careful with the micro USB connector on the Pi Zero as these are relatively fragile.
+- Is the USB cable OK? Check carefully to ensure it's not been accidentally damaged by being pinched in the box's seal when it was closed.
+- Are you using the correct USB port on the Pi Zero? It's labelled on the white PCB overlay, but you need to be using the USB socket closest to the HDMI socket. The other USB socket is only a power input - it's useless for communicating over.
+- Is there any sign of physical damage to the USB socket? It's not sitting at an angle: left or right, pointing up or down? It's only a surface-mounting socket, so it could have been damaged if the cable was pulled or bumped.
 - If you happen to have another *supported* camera handy, move the USB connector to it, wake it, then see if everything comes good. If it does, the problem is with the original camera. 
-- If you happen to have a keyboard or mouse, plug it into the socket. If the socket and board are good. <TODO>
+- If you have a keyboard or mouse handy, plug it into the USB socket. If the socket and board are good, the device should show signs of life. Tap the CapsLock, NumLock and ScrollLock buttons and see if the corresponding LED lights, or that the LED on your optical mouse is illuminated.
+- If the keyboard/mouse test fail, it's starting to look like you have a damaged Pi or cabling. Replace the OTG cable (if you're using one to convert to USB-A) if you haven't already. 
+- If you've reached this step it's not looking good. Try a power-down reboot of the Pi (rather than just a software reboot). To _elegantly_ do this, remove the jumper that's on the top two pins of J2. Once the Pi has shutdown, remove power from the board, reinstate the top J2 jumper and reapply power.
+- If USB is still down, replace the Pi and/or entire PCB.
 <hr/>
 
