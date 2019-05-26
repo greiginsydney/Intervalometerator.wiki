@@ -1,5 +1,12 @@
 # Troubleshooting
 
+Jump to the relevant section:
+
+- [Browser Errors](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#browser-errors)
+- [Application Errors](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#application-errors)
+- [Camera Errors](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#camera-errors)
+- [USB Errors](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#usb-errors)
+
 <hr/>
 
 ## Browser Errors
@@ -22,6 +29,7 @@ If you're seeing this as a result of a build step, or you're working on the code
 
 The Pi's probably still booting. Wait a little while and refresh the page in your browser.
 
+[Top](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#troubleshooting)
 <hr/>
 
 ## Application Errors 
@@ -55,6 +63,7 @@ Another thread (or user) is currently accessing the camera. This may just be a b
 ### No storage info available
 This message displays if the camera reports a missing or faulty memory card. 
 
+[Top](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#troubleshooting)
 <hr/>
 
 ## Camera Errors
@@ -73,6 +82,7 @@ Had the camera reported it had 'nn' images and a datestamp for the last one we w
 
 Manual intervention at this stage was required, and an in-person check of the camera reported it saying "No card in camera". A test for this issue was added to intvlm8r.py, and it now reports "No storage info available" to the web-page.
 
+[Top](https://github.com/greiginsydney/Intervalometerator/wiki/Troubleshooting#troubleshooting)
 <hr/>
 
 ## USB Errors
