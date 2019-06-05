@@ -1,4 +1,3 @@
-# Troubleshooting
 
 Jump to the relevant section:
 
