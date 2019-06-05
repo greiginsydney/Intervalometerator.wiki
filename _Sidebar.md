@@ -1,5 +1,5 @@
 - [Home](https://github.com/greiginsydney/Intervalometerator/wiki)
--[Time-lapse Basics](https://github.com/greiginsydney/Intervalometerator/wiki/Time-lapse-basics)
+- [Time-lapse Basics](https://github.com/greiginsydney/Intervalometerator/wiki/Time-lapse-basics)
 - Development:
     - [Design Decisions](https://github.com/greiginsydney/Intervalometerator/wiki/Design-Decisions)
     - [History](https://github.com/greiginsydney/Intervalometerator/wiki/History)
