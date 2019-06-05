@@ -1,4 +1,3 @@
-# History
 
 With almost 12 months having passed from conception to the v1 public release, the hardware has evolved through a fairly standard development process. We love a "making-of", and we're pretty confident that others will appreciate seeing some of the steps that went into making the finished product.
 
