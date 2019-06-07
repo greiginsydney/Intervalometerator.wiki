@@ -12,4 +12,7 @@ To come.
 
 ### More reading
 
+- [learntimelapse.com](https://www.learntimelapse.com/)
+- [timelapsenetwork.com](https://timelapsenetwork.com/)
+- [LRTimelapse](https://lrtimelapse.com/) 
 - [Make Your Own Time-Lapse Photography System](https://creativepro.com/make-your-own-time-lapse-photography-system/)
