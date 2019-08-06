@@ -1,5 +1,5 @@
 - [Home](https://github.com/greiginsydney/Intervalometerator/wiki)
-- [Tested/Suppored Cameras](https://github.com/greiginsydney/Intervalometerator/wiki/Tested---supported-cameras)
+- [Tested/Supported Cameras](https://github.com/greiginsydney/Intervalometerator/wiki/Tested---supported-cameras)
 - [Time-lapse Basics](https://github.com/greiginsydney/Intervalometerator/wiki/Time-lapse-basics)
 - Development:
     - [Design Decisions](https://github.com/greiginsydney/Intervalometerator/wiki/Design-Decisions)
