@@ -28,7 +28,7 @@ Want to give your camera a comprehensive test? Take it through this table of tes
 
 | Step | Action | Success? | Notes |
 |:---:|:---|:---|:---|
-|1| Is the intvlm8r able to wake the camera and fire a shot on schedule? (If your camera has a manual shutter input, problems here might be wiring and not 'compatibility' per-se. Check the build docs for more details)||
+|1| Is the intvlm8r able to wake the camera and fire a shot on schedule? (If your camera has a manual shutter input, problems here might be wiring and not 'compatibility' per se. Check the build docs for more details)||
 |2| Does "Wake the camera" wake it?||
 |3| Having woken the camera, does the home page correctly report Camera, Lens, images, available shots & battery?||
 |4| Assuming the camera's not in .raw mode (and there's at least one photo on its memory card), is the last image visible on the home page?||
@@ -38,4 +38,9 @@ Want to give your camera a comprehensive test? Take it through this table of tes
 |8| Can you Apply changes that stick when the page reloads?||
 |9| On the Transfer Settings page, can you click Copy Now, and then after some time (depending on how many images are on the camera) the count is correct on the Home page?||
 
+<br />
+
+A failure of any of these tests isn't necessarily the kiss of death for your camera. It might be something we can tweak in the code.
+
+<br />
  
