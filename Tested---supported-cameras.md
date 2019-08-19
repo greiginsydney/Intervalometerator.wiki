@@ -2,7 +2,7 @@
 
 # Support requirements
 
-There are two basic requirements for compatibility: your camera needs to have a manual shutter input, and be compatible with the gPhoto project. If you pass those tests you should be good.
+There are three basic requirements for compatibility: your camera needs to have a “cable release” socket (that doesn't use the camera’s USB port), be able to be powered by an external power source either via a power socket or a dummy battery and be able to be remote controlled by gphoto via USB. (See [http://www.gphoto.org/doc/remote/](http://www.gphoto.org/doc/remote/).) If you pass those tests you should be good.
 
 These models of camera have all been tested by contributors to the project:
 
