@@ -12,6 +12,8 @@ These models of camera have all been tested by contributors to the project:
 | 6D | Yes||
 | 60D | Yes ||
 | 600D | Yes||
+| 550D | Yes||
+| 40D | Yes||
 
 ## Sony
 | Model | Tested OK? | Notes |
