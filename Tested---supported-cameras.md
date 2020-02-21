@@ -10,6 +10,7 @@ These models of camera have all been tested by contributors to the project:
 | Model | Tested OK? | Notes |
 |:---:|:---:|:---|
 | 6D | Yes||
+| 7D | Yes||
 | 60D | Yes ||
 | 600D | Yes||
 | 550D | Yes||
