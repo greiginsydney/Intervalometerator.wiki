@@ -44,8 +44,7 @@ Want to give your camera a comprehensive test? Take it through this table of tes
 
 <br />
 Before using any camera, it's recommended that you update the camera's firmware to the latest version. Some older firmware versions are known to have problems with gphoto2.
-
+<br />
 A failure of any of these tests isn't necessarily the kiss of death for your camera. It might be something we can tweak in the code.
-
 <br />
  
