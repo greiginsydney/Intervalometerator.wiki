@@ -43,8 +43,9 @@ Want to give your camera a comprehensive test? Take it through this table of tes
 |10| On the Transfer Settings page, can you click Copy Now, and then after some time (depending on how many images are on the camera) the count is correct on the Home page?||
 
 <br />
+
 Before using any camera, it's recommended that you update the camera's firmware to the latest version. Some older firmware versions are known to have problems with gphoto2.
-<br />
+
 A failure of any of these tests isn't necessarily the kiss of death for your camera. It might be something we can tweak in the code.
-<br />
+
  
