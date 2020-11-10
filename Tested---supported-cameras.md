@@ -11,7 +11,7 @@ These models of camera have all been tested by contributors to the project:
 |:---:|:---:|:---|
 | 6D | Yes||
 | 7D | Yes||
-| 60D | Yes ||
+| 60D | Yes |I recently plugged the 60D in again and found that the 7.5v power supply wasn't enough for the camera. It may be something in the camera (different, more power hungry lens?) but it will be worth double checking that yours is OK.|
 | 600D | Yes||
 | 550D | Yes||
 | 40D | Yes||
