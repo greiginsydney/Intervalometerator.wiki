@@ -16,6 +16,18 @@ These models of camera have all been tested by contributors to the project:
 | 550D | Yes||
 | 40D | Yes||
 
+## Nikon
+
+Software support for Nikon cameras is coming in release 4.1.0, ETA early June 2021.
+
+If your camera has a separate connector for remote control and USB, and the common (sleeve) of the 2.5mm plug is negative with respect to the tip and/or ring, we expect it will be supported. To confirm this, hold the negative (black) probe of a digital multimeter/voltmeter on the sleeve - the conductor furthest away from the tip - and touch the positive (red) probe on either the tip or the middle conductor (the 'ring'). If the voltmeter reads a positive voltage (typically in the 2-3V range) you're good!
+
+| Model | Tested OK? | Notes |
+|:---:|:---:|:---|
+| D700 | Yes - with PCB mods. | The D700 remote has a common positive on the remote connector, where the current PCB is designed for common negative. A PCB update will accommodate this in future. |
+| D3300 | Yes ||
+| D5200 | TBC |Testing underway (as at 13 May 2021)|
+
 ## Sony
 | Model | Tested OK? | Notes |
 |:---:|:---:|:---|
