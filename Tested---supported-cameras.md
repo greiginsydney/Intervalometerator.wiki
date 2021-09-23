@@ -2,7 +2,7 @@
 
 # Support requirements
 
-There are three basic requirements for compatibility: your camera needs to have a “cable release” socket (that doesn't use the camera’s USB port), be able to be powered by an external power source either via a power socket or a dummy battery and be able to be remote controlled by gphoto via USB. (See [http://www.gphoto.org/doc/remote/](http://www.gphoto.org/doc/remote/).) If you pass those tests you should be good.
+There are three basic requirements for compatibility: your camera needs to have a “cable release” socket (that doesn't use the camera’s USB port), be able to be powered by an external power source either via a power socket or a dummy battery and be able to be remote controlled by gphoto via USB. (See [http://www.gphoto.org/proj/libgphoto2/support.php](http://www.gphoto.org/proj/libgphoto2/support.php).) If you pass those tests you should be good.
 
 These models of camera have all been tested by contributors to the project:
 
@@ -11,7 +11,7 @@ These models of camera have all been tested by contributors to the project:
 |:---:|:---:|:---|
 | 6D | Yes||
 | 7D | Yes||
-| 60D | Yes |I recently plugged the 60D in again and found that the 7.5v power supply wasn't enough for the camera. It may be something in the camera (different, more power hungry lens?) but it will be worth double checking that yours is OK.|
+| 60D | Yes ||
 | 600D | Yes||
 | 550D | Yes||
 | 40D | Yes||
@@ -24,7 +24,7 @@ If your camera has a separate connector for remote control and USB, and the comm
 
 | Model | Tested OK? | Notes |
 |:---:|:---:|:---|
-| D700 | Yes - with PCB mods. | The D700 remote has a common positive on the remote connector, where the current PCB is designed for common negative. A PCB update will accommodate this in future. |
+| D700 | Yes||
 | D3300 | Yes ||
 | D5200 | TBC |Testing underway (as at 13 May 2021)|
 
