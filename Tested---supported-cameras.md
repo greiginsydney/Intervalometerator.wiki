@@ -9,12 +9,19 @@ These models of camera have all been tested by contributors to the project:
 ## Canon
 | Model | Tested OK? | Notes |
 |:---:|:---:|:---|
+| 250D | Partial | Requires Raspbian 'bullseye' & libgphoto 2.25.27 or later for full support|
+| 40D | Yes||
+| R5 | Partial\* | Requires Raspbian 'bullseye' & libgphoto 2.25.27 or later for full support|
+| 550D | Yes||
+| R6 | Partial\* | Requires Raspbian 'bullseye' & libgphoto 2.25.27 or later for full support|
 | 6D | Yes| WiFi needs to be Disabled|
-| 7D | Yes||
 | 60D | Yes ||
 | 600D | Yes||
-| 550D | Yes||
-| 40D | Yes||
+| 7D | Yes||
+| 700D | Yes||
+| 90D | Partial\* | Requires Raspbian 'bullseye' & libgphoto 2.25.27 or later for full support|
+
+\* Untested. Theoretically partially supported as generic PTP cameras pending full support in libgphoto.
 
 ## Nikon
 
